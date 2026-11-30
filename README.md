@@ -7,7 +7,7 @@ Everything I publish is real, checkable work, labeled by evidence type (`LAB`, `
 ## Live work
 
 - **[Web & API Pentest Portfolio](https://tawffik.github.io/web-api-pentest-portfolio/)** — capability matrix, methodology, playbooks, assessment roadmap
-- **[Zero Track Blog](https://tawffik.github.io/blog/)** — original security research; every claim ties to a checkable record
+- **[Zero Track Blog](https://tawffik.github.io/blog/)** — security research notes and engineering writeups
 - **[Zero Track Showcase](https://tawffik.github.io/zero-track-showcase/)** — runnable, sanitized skeleton of an authorized recon → exposure-classification → triage pipeline
 - **[Nx01 Platform snapshot](https://tawffik.github.io/web-api-pentest-portfolio/platform/)** — static export of the lab platform and its append-only ledger
 
